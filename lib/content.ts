@@ -10,15 +10,13 @@ export const annualReportUrl =
 
 export const nav = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
   { label: "News Updates", href: "/news-updates" },
   { label: "FAQ", href: "/faq" },
-  { label: "Donate", href: "/donate" },
   { label: "Publications", href: "/publications" },
   { label: "Contact Us", href: "/#contact" },
 ];
 
-export const heroImage = "/African Wild Dogs on a Sunlit Mound.png";
+export const heroImage = "/painted-dogs-hero.png";
 
 export const intro = {
   title: "African wild dogs are one of the most endangered species in all of Africa.",

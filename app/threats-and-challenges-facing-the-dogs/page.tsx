@@ -50,7 +50,7 @@ export default function ThreatsChallengesPage() {
             ))}
           </div>
 
-          <a href={donateUrl} target="_blank" rel="noopener noreferrer" className="mt-16 flex items-center justify-between rounded-[2rem] bg-ember px-7 py-8 text-white sm:px-9">
+          <a href={donateUrl} target="_blank" rel="noopener noreferrer" className="mt-16 flex max-w-3xl items-center justify-between rounded-[2rem] bg-ember px-7 py-8 text-white sm:px-9">
             <span>
               <span className="block text-xs font-bold uppercase tracking-[0.25em] text-white/70">Help protect painted dogs</span>
               <span className="mt-2 block text-3xl font-black">Donate &amp; get involved</span>

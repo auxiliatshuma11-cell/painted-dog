@@ -27,7 +27,7 @@ export default function Gallery() {
                   alt={g.alt}
                   fill
                   sizes="(min-width: 1024px) 420px, (min-width: 640px) 58vw, 82vw"
-                  className="object-cover transition duration-700 group-hover:scale-105"
+                  className="photo-crop transition duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 flex items-end bg-gradient-to-t from-black/45 via-transparent to-transparent p-5">
                   <span className="text-sm font-bold text-white/90">

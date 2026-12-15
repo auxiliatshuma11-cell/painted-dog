@@ -17,7 +17,7 @@ export default function PublicPageHeader({ eyebrow, title, description, image, c
       <Navbar />
       <main>
         <header className="relative min-h-[440px] overflow-hidden bg-bush pt-20 text-white sm:min-h-[520px]">
-          <Image src={image} alt="" fill priority sizes="100vw" className="object-cover" />
+          <Image src={image} alt="" fill priority sizes="100vw" className="photo-crop" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 to-black/15" />
           <div className="relative mx-auto flex min-h-[420px] max-w-7xl items-end px-5 pb-14 sm:min-h-[500px] sm:px-8 sm:pb-16">
             <div className="max-w-3xl border-l-4 border-ember pl-5 sm:pl-8">

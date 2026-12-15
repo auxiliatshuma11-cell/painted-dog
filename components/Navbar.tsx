@@ -28,7 +28,14 @@ export default async function Navbar() {
         <ul className="hidden items-center gap-5 text-sm lg:flex">
           {nav.map((item) => (
             <li key={item.label}>
-              <a href={item.href} className="font-semibold transition hover:text-ember">
+              <a
+                href={item.href}
+                className={
+                  item.label === "About the dogs"
+                    ? "inline-flex items-center rounded-full border border-white/45 px-4 py-2.5 font-bold transition hover:border-ember hover:bg-ember hover:text-white"
+                    : "font-semibold transition hover:text-ember"
+                }
+              >
                 {item.label}
               </a>
             </li>
@@ -47,7 +54,14 @@ export default async function Navbar() {
           <ul className="absolute right-0 top-full mt-3 w-64 rounded-2xl bg-white p-2 text-sm text-stone-800 shadow-2xl">
             {nav.map((item) => (
               <li key={item.label}>
-                <a href={item.href} className="block rounded-lg px-3 py-2 hover:bg-orange-50 hover:text-savanna">
+                <a
+                  href={item.href}
+                  className={
+                    item.label === "About the dogs"
+                      ? "mt-1 block rounded-full border border-ember px-3 py-2.5 text-center font-bold text-ember hover:bg-ember hover:text-white"
+                      : "block rounded-lg px-3 py-2 hover:bg-orange-50 hover:text-savanna"
+                  }
+                >
                   {item.label}
                 </a>
               </li>
@@ -86,15 +100,6 @@ export default async function Navbar() {
           )}
         </div>
       </nav>
-
-      <a
-        href={donateUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="fixed bottom-4 left-4 right-4 z-[60] flex min-h-12 items-center justify-center rounded-full bg-ember px-5 text-sm font-bold uppercase tracking-wide text-white shadow-[0_16px_50px_rgba(240,82,61,.38)] lg:hidden"
-      >
-        Donate &amp; get involved
-      </a>
     </header>
   );
 }

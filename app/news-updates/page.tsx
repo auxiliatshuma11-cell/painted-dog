@@ -45,7 +45,7 @@ export default async function NewsUpdatesPage() {
                 alt="PDC 2025 Annual Report"
                 fill
                 sizes="(min-width: 768px) 40vw, 100vw"
-                className="object-cover transition duration-700 group-hover:scale-105"
+                className="photo-crop object-[50%_42%] transition duration-700 group-hover:scale-105"
               />
             </div>
             <div className="flex flex-col justify-center p-7 sm:p-10">
@@ -73,7 +73,7 @@ export default async function NewsUpdatesPage() {
                     alt={item.title}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                    className="object-cover transition duration-700 group-hover:scale-105"
+                    className="photo-crop object-[50%_38%] transition duration-700 group-hover:scale-105"
                   />
                 </div>
                 <div className="p-6">

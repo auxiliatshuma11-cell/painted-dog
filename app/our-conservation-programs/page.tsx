@@ -28,7 +28,7 @@ export default function ConservationProgramsPage() {
                   alt="PDC anti-poaching team"
                   fill
                   sizes="(min-width: 1024px) 33vw, 100vw"
-                  className="object-cover"
+                  className="photo-crop object-[50%_42%]"
                 />
               </div>
               <div className="p-7">
@@ -50,7 +50,7 @@ export default function ConservationProgramsPage() {
                   alt="Peter and Geshem at the PDC rehabilitation facility"
                   fill
                   sizes="(min-width: 1024px) 33vw, 100vw"
-                  className="object-cover"
+                  className="photo-crop object-[50%_38%]"
                 />
               </div>
               <div className="p-7">
@@ -73,7 +73,7 @@ export default function ConservationProgramsPage() {
                   alt="PDC tracking and monitoring work"
                   fill
                   sizes="(min-width: 1024px) 33vw, 100vw"
-                  className="object-cover"
+                  className="photo-crop object-[50%_40%]"
                 />
               </div>
               <div className="p-7">

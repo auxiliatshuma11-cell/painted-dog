@@ -40,7 +40,7 @@ export default async function Updates() {
                   alt={u.title}
                   fill
                   sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                  className="object-cover transition duration-700 group-hover:scale-105"
+                  className="photo-crop transition duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent opacity-70 transition duration-500 group-hover:opacity-100" />
                 <div className="absolute inset-x-0 bottom-0 translate-y-full p-5 text-white opacity-0 transition duration-500 group-hover:translate-y-0 group-hover:opacity-100">

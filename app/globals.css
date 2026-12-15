@@ -23,6 +23,11 @@ body {
   color: white;
 }
 
+.photo-crop {
+  object-fit: cover;
+  object-position: 50% 38%;
+}
+
 .gallery-marquee-track {
   animation: gallery-marquee 42s linear infinite;
   will-change: transform;

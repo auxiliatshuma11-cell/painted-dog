@@ -118,7 +118,7 @@ export default function PdcTeamPage() {
                 fill
                 priority
                 sizes="(min-width: 768px) 42vw, 100vw"
-                className="object-cover"
+                className="photo-crop object-[50%_28%]"
               />
             </div>
             <div className="flex flex-col justify-center p-7 sm:p-10">
@@ -147,7 +147,7 @@ export default function PdcTeamPage() {
                     alt={person.name}
                     fill
                     sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                    className="object-cover"
+                    className="photo-crop object-[50%_28%]"
                   />
                 </div>
                 <div className="p-7 sm:p-8">
@@ -175,7 +175,7 @@ export default function PdcTeamPage() {
                     alt="Enock Zulu"
                     fill
                     sizes="(min-width: 768px) 280px, 100vw"
-                    className="object-cover"
+                    className="photo-crop object-[50%_30%]"
                   />
                 </div>
                 <div className="flex flex-col justify-center p-7 sm:p-9">
@@ -219,7 +219,7 @@ export default function PdcTeamPage() {
                   alt="Anti-Poaching Team"
                   fill
                   sizes="100vw"
-                  className="object-cover"
+                  className="photo-crop object-[50%_42%]"
                 />
               </div>
               <figcaption className="px-6 py-5">
@@ -233,7 +233,7 @@ export default function PdcTeamPage() {
             href={donateUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-16 flex items-center justify-between rounded-[2rem] bg-ember px-7 py-8 text-white sm:px-9"
+            className="mt-16 flex max-w-3xl items-center justify-between rounded-[2rem] bg-ember px-7 py-8 text-white sm:px-9"
           >
             <span>
               <span className="block text-xs font-bold uppercase tracking-[0.25em] text-white/70">Stand with the team</span>

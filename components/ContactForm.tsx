@@ -26,7 +26,7 @@ export default function ContactForm() {
             {state?.success && <p className="text-sm text-green-400 sm:col-span-2">{state.success}</p>}
             <button
               disabled={pending}
-              className="mt-2 w-full rounded-full bg-ember py-4 font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-savanna disabled:opacity-60 sm:col-span-2"
+              className="mt-2 w-full max-w-xs justify-self-start rounded-full bg-ember px-8 py-4 font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-savanna disabled:opacity-60 sm:col-span-2"
             >
               {pending ? "Sending..." : "Send message"}
             </button>
